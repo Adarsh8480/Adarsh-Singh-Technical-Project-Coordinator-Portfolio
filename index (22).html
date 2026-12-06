@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b3b">
+<title>Adarsh Kumar Singh | Project Coordination Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071b3b;--blue:#1265d8;--cyan:#21c4df;--ink:#13243d;--muted:#62728a;--pale:#eff7ff;--line:#dce8f4;--white:#fff}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(7,27,59,.96);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font:800 21px 'Manrope',sans-serif;letter-spacing:-.8px}.brand span{color:var(--cyan)}
+nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:700;color:#dce8f8}
+nav a{transition:.2s}nav a:hover{color:var(--cyan)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:6px;background:var(--blue);color:#fff;font-weight:700;font-size:13px;transition:.2s;border:1px solid var(--blue)}
+.nav-cta:hover,.btn:hover{background:#0b52b8;transform:translateY(-2px)}
+.menu{display:none;background:none;border:0;color:white;font-size:25px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#061a38 0%,#0b2e61 62%,#0b4a82 100%);color:white;padding:104px 0 96px}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(33,196,223,.22);border-radius:50%;width:520px;height:520px;right:-150px;top:-230px}
+.hero:after{width:380px;height:380px;right:-80px;top:-160px}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:60px;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#77e7f3;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800}
+.eyebrow:before{content:"";width:27px;height:2px;background:var(--cyan)}
+h1,h2,h3{font-family:'Manrope',sans-serif;line-height:1.15;letter-spacing:-1px}
+h1{font-size:clamp(42px,6vw,68px);margin:20px 0 18px;font-weight:800;max-width:760px}
+h1 span{color:#47d6e9}
+.hero p{max-width:660px;color:#d4e1f1;font-size:17px;margin:0 0 30px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}.btn-outline{background:transparent;border-color:rgba(255,255,255,.45)}.btn-outline:hover{background:rgba(255,255,255,.1)}
+.hero-card{justify-self:end;width:min(100%,330px);padding:30px;border:1px solid rgba(255,255,255,.2);border-radius:14px;background:rgba(255,255,255,.07);backdrop-filter:blur(8px);box-shadow:0 20px 60px #00122c55}
+.avatar{width:74px;height:74px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,var(--cyan),#2470df);font:800 26px 'Manrope';color:#061a38;margin-bottom:20px}
+.hero-card h3{font-size:19px;margin:0 0 5px}.hero-card p{font-size:13px;margin:0;color:#c3d5e9}.mini-line{height:1px;background:#ffffff2b;margin:22px 0}.hero-tags{display:flex;gap:8px;flex-wrap:wrap}.hero-tags span{font-size:11px;border:1px solid #ffffff38;border-radius:30px;padding:6px 10px;color:#e2f5ff}
+section{padding:86px 0}.section-head{max-width:680px;margin-bottom:38px}.kicker{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);font-weight:800}.section-head h2{font-size:clamp(30px,4vw,42px);margin:10px 0 12px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
+.about{background:#f6faff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}.about-copy p{color:var(--muted);margin-top:0}.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.info{padding:18px;border:1px solid var(--line);border-radius:9px;background:white}.info strong{display:block;color:var(--navy);font-size:13px}.info span{font-size:12px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:12px;padding:25px;background:white;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #0a376015;border-color:#b8d5f4}.icon{width:42px;height:42px;border-radius:10px;background:var(--pale);color:var(--blue);display:grid;place-items:center;font-size:20px;margin-bottom:17px}.card h3{font-size:18px;margin:0 0 10px;color:var(--navy);letter-spacing:-.4px}.card p{font-size:13px;color:var(--muted);margin:0}
+.experience{background:var(--pale)}.timeline{display:grid;gap:17px}.job{display:grid;grid-template-columns:220px 1fr;gap:25px;background:white;border:1px solid var(--line);border-radius:12px;padding:25px}.job-meta strong{display:block;color:var(--navy);font:700 16px 'Manrope'}.job-meta span{font-size:12px;color:var(--muted)}.job-content h3{font-size:18px;margin:0 0 10px;color:var(--navy)}.job-content ul{padding-left:18px;margin:0;color:var(--muted);font-size:13px}.job-content li{margin:5px 0}
+.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.project{border:1px solid var(--line);border-radius:13px;overflow:hidden;background:#fff}.project-top{height:145px;background:linear-gradient(120deg,#071b3b,#1265d8);display:flex;align-items:center;justify-content:center;color:#fff;font:800 28px 'Manrope';letter-spacing:-1px;position:relative}.project-top:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #ffffff38;border-radius:50%;right:20px;top:-70px}.project-body{padding:24px}.project-body h3{margin:0 0 9px;color:var(--navy);font-size:20px}.project-body p{margin:0;color:var(--muted);font-size:13px}
+.skills{background:#f6faff}.skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.skill{background:white;border:1px solid var(--line);border-radius:10px;padding:22px}.skill h3{font-size:16px;margin:0 0 13px;color:var(--navy);letter-spacing:-.3px}.pills{display:flex;gap:8px;flex-wrap:wrap}.pills span{background:#edf5ff;color:#24548d;padding:7px 11px;border-radius:5px;font-size:11px;font-weight:700}
+.education-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.edu{padding:21px;border-left:3px solid var(--cyan);background:#f7fbff;border-radius:0 9px 9px 0}.edu h3{font-size:16px;margin:0 0 6px;color:var(--navy)}.edu p{font-size:13px;color:var(--muted);margin:0}.certs{margin-top:25px;padding:22px;border:1px solid var(--line);border-radius:10px}.certs h3{margin:0 0 12px;font-size:16px}.certs ul{margin:0;padding-left:19px;color:var(--muted);font-size:13px}
+.contact{background:linear-gradient(115deg,#061a38,#0b3c77);color:#fff}.contact .section-head h2{color:white}.contact .section-head p{color:#c8d8eb}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.contact-links{display:grid;gap:12px}.contact-link{padding:15px 17px;border:1px solid #ffffff35;border-radius:8px;color:#e5f3ff;font-size:13px;transition:.2s}.contact-link:hover{background:#ffffff12;border-color:var(--cyan)}.contact-note{border:1px solid #ffffff30;background:#ffffff0c;padding:28px;border-radius:12px}.contact-note h3{font-size:22px;margin:0 0 10px}.contact-note p{color:#c8d8eb;font-size:13px;margin:0 0 20px}
+footer{background:#04132b;color:#a9bdd4;padding:22px 0;font-size:11px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:850px){nav{gap:15px}.hero-grid{grid-template-columns:1fr}.hero-card{justify-self:start;width:100%;max-width:440px}.cards{grid-template-columns:1fr 1fr}.about-grid{gap:25px}.job{grid-template-columns:170px 1fr}}
+@media(max-width:640px){.wrap{width:min(100% - 32px,1160px)}.nav{height:66px}.menu{display:block}nav{display:none;position:absolute;top:66px;left:0;right:0;background:#071b3b;padding:18px 22px 24px;flex-direction:column;align-items:flex-start;border-top:1px solid #ffffff22}nav.open{display:flex}.nav-cta{display:none}.hero{padding:75px 0 68px}.hero-grid{gap:35px}h1{font-size:43px}.hero p{font-size:15px}section{padding:65px 0}.about-grid,.contact-grid,.project-grid,.skill-groups,.education-grid{grid-template-columns:1fr}.info-grid{gap:9px}.cards{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:12px;padding:20px}.job-meta{padding-bottom:12px;border-bottom:1px solid var(--line)}.project-top{height:125px}.footer-row{flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">AdarshSingh<span>.</span></a>
+    <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Let's Connect ↗</a>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">Project Coordination · Business Analysis</div>
+   <h1>Turning requirements into <span>organized execution.</span></h1>
+   <p>I'm Adarsh Kumar Singh, a Computer Science graduate with experience in business analysis, project documentation, data management, and cross-functional coordination.</p>
+   <div class="actions"><a class="btn" href="#experience">Explore My Experience ↗</a><a class="btn btn-outline" href="#contact">Contact Me</a></div>
+  </div>
+  <aside class="hero-card">
+   <div class="avatar">AS</div>
+   <h3>Adarsh Kumar Singh</h3>
+   <p>Technical Project Coordination · Business Analysis</p>
+   <div class="mini-line"></div>
+   <div class="hero-tags"><span>Project Tracking</span><span>Documentation</span><span>Team Coordination</span><span>Data Analysis</span></div>
+  </aside>
+ </div>
+</section>
+<section class="about" id="about">
+ <div class="wrap about-grid">
+  <div class="section-head"><div class="kicker">About Me</div><h2>Bringing structure to people, processes, and projects.</h2><p>A technical foundation paired with a practical understanding of requirements, documentation, and collaborative execution.</p></div>
+  <div class="about-copy"><p>I am a Computer Science graduate from United College of Engineering and Research, with experience supporting business requirements, organizing project information, validating data, and coordinating with stakeholders. I enjoy working at the intersection of technology and operations, helping teams stay aligned and work move forward.</p><div class="info-grid"><div class="info"><strong>Education</strong><span>B.Tech, Computer Science</span></div><div class="info"><strong>Based in</strong><span>Gurgaon, India</span></div><div class="info"><strong>Focus</strong><span>Project Coordination</span></div><div class="info"><strong>Approach</strong><span>Analytical & Collaborative</span></div></div></div>
+ </div>
+</section>
+<section id="strengths">
+ <div class="wrap"><div class="section-head"><div class="kicker">What I Bring</div><h2>Core strengths</h2><p>Capabilities developed through business analysis experience and collaborative technical projects.</p></div>
+ <div class="cards">
+  <article class="card"><div class="icon">◎</div><h3>Project Coordination</h3><p>Supporting task coordination, project tracking, progress monitoring, and team communication.</p></article>
+  <article class="card"><div class="icon">▤</div><h3>Documentation & Reporting</h3><p>Organizing project information, maintaining records, and preparing clear documentation.</p></article>
+  <article class="card"><div class="icon">⌕</div><h3>Business Analysis</h3><p>Understanding requirements, conducting research, and analyzing information to support decisions.</p></article>
+ </div></div>
+</section>
+<section class="experience" id="experience">
+ <div class="wrap"><div class="section-head"><div class="kicker">Professional Journey</div><h2>Work experience</h2><p>Experience in requirement analysis, research, documentation, and stakeholder coordination.</p></div>
+ <div class="timeline">
+  <article class="job"><div class="job-meta"><strong>Zodiac Solutions</strong><span>Gurgaon · Aug 2026 – Oct 2026</span></div><div class="job-content"><h3>Trainee US IT Recruiter</h3><ul><li>Analyzed requirements and translated them into relevant search criteria.</li><li>Conducted research and maintained accurate records using professional platforms.</li><li>Coordinated with stakeholders and followed up on requirements to support smooth execution.</li><li>Evaluated and validated information while managing multiple tasks efficiently.</li></ul></div></article>
+  <article class="job"><div class="job-meta"><strong>Infera</strong><span>Noida · Oct 2025 – Jan 2026</span></div><div class="job-content"><h3>Business Analyst Trainee</h3><ul><li>Gathered and analyzed business requirements through discussions with internal teams and stakeholders.</li><li>Prepared and maintained project documentation to support business objectives.</li><li>Collected, analyzed, and validated project data using MS Excel and MS Office.</li><li>Coordinated with cross-functional teams to track project progress and support timely execution.</li></ul></div></article>
+ </div></div>
+</section>
+<section id="projects">
+ <div class="wrap"><div class="section-head"><div class="kicker">Selected Work</div><h2>Projects</h2><p>Technical projects demonstrating collaboration, documentation, testing, and feature validation.</p></div>
+ <div class="project-grid">
+  <article class="project"><div class="project-top">BloodLink</div><div class="project-body"><h3>Blood Donation & Inventory Management</h3><p>Developed a web-based platform for blood donation and availability management, featuring donor registration, eligibility checking, donor search, and inventory management. Supported project documentation, data management, testing, and team coordination.</p></div></article>
+  <article class="project"><div class="project-top">Face Recognition</div><div class="project-body"><h3>Face Attendance System with Anti-Spoofing</h3><p>Contributed to a face recognition-based attendance system to improve attendance tracking and prevent fraudulent check-ins. Supported testing, feature validation, issue tracking, and project documentation.</p></div></article>
+ </div></div>
+</section>
+<section class="skills" id="skills">
+ <div class="wrap"><div class="section-head"><div class="kicker">Capabilities</div><h2>Skills & tools</h2><p>A mix of coordination, analytical, productivity, and technical skills.</p></div>
+ <div class="skill-groups">
+  <div class="skill"><h3>Project Coordination</h3><div class="pills"><span>Project Tracking</span><span>Task Coordination</span><span>Progress Monitoring</span><span>Team Coordination</span></div></div>
+  <div class="skill"><h3>Documentation & Reporting</h3><div class="pills"><span>Project Documentation</span><span>Data Management</span><span>Status Reporting</span><span>Record Maintenance</span></div></div>
+  <div class="skill"><h3>Business Analysis</h3><div class="pills"><span>Requirement Gathering</span><span>Requirement Analysis</span><span>Data Analysis</span><span>Research</span></div></div>
+  <div class="skill"><h3>Tools & Technologies</h3><div class="pills"><span>MS Excel</span><span>MS Office</span><span>PowerPoint</span><span>SQL</span><span>MySQL</span><span>Java</span><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+  <div class="skill"><h3>Professional Skills</h3><div class="pills"><span>Communication</span><span>Analytical Thinking</span><span>Problem Solving</span><span>Critical Thinking</span><span>Organizational Skills</span><span>Time Management</span></div></div>
+  <div class="skill"><h3>Certifications</h3><div class="pills"><span>Web Development Internship</span><span>Android Application Development</span><span>Network Management & Web Development</span></div></div>
+ </div></div>
+</section>
+<section id="education">
+ <div class="wrap"><div class="section-head"><div class="kicker">Academic Background</div><h2>Education & certifications</h2></div>
+ <div class="education-grid">
+  <div class="edu"><h3>Bachelor of Technology – Computer Science and Engineering</h3><p>United College of Engineering and Research, Prayagraj · Oct 2021 – Jul 2025</p></div>
+  <div class="edu"><h3>Intermediate (PCM) – 83%</h3><p>Shakun Vidya Niketan, Prayagraj · Apr 2020 – Jun 2021</p></div>
+  <div class="edu"><h3>High School – 87%</h3><p>Shakun Vidya Niketan, Prayagraj · Apr 2018 – Jun 2019</p></div>
+ </div>
+ <div class="certs"><h3>Certifications</h3><ul><li>Web Development Internship – Prodigy InfoTech</li><li>Android Application Development (Core Java) – NETCAMP</li><li>Network Management & Web Development – NETCAMP</li></ul></div>
+ </div>
+</section>
+<section class="contact" id="contact">
+ <div class="wrap contact-grid">
+  <div class="section-head"><div class="kicker" style="color:#66deed">Get In Touch</div><h2>Let's connect and create meaningful progress.</h2><p>Open to opportunities in project coordination, business analysis, and technical operations.</p></div>
+  <div class="contact-links">
+   <a class="contact-link" href="mailto:adarshkumarsingh8480@gmail.com">✉ &nbsp; adarshkumarsingh8480@gmail.com</a>
+   <a class="contact-link" href="tel:+919794048480">☎ &nbsp; +91 97940 48480</a>
+   <a class="contact-link" href="https://www.linkedin.com/in/adarsh-kumar-singh-92b392224" target="_blank" rel="noopener">↗ &nbsp; LinkedIn Profile</a>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 Adarsh Kumar Singh. All rights reserved.</span><span>Designed with a technology-first, Watsoo-inspired visual direction.</span><a href="#home">Back to top ↑</a></div></footer>
+<script>
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
+</script>
+</body>
+</html>
